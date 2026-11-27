@@ -12,6 +12,9 @@ import argparse, json, os, sys
 import numpy as np, pandas as pd, statsmodels.formula.api as smf
 sys.path.insert(0, os.path.dirname(__file__))
 from common import F_ADJUSTED, prepare, regression_frame
+import sys as _sys
+if hasattr(_sys.stdout, 'reconfigure'):
+    _sys.stdout.reconfigure(encoding='utf-8', errors='replace')  # Windows consoles
 
 BETA = 'C(cls)[T.β-rich]'
 
@@ -35,7 +38,7 @@ def main():
 
     out = {'cluster_robust_adjusted': cr, 'class_x_logMW_interaction': inter}
     os.makedirs(os.path.dirname(a.out) or '.', exist_ok=True)
-    json.dump(out, open(a.out, 'w'), indent=1)
+    json.dump(out, open(a.out, 'w', encoding='utf-8'), indent=1)
     print(json.dumps(out, indent=1))
 
 

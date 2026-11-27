@@ -22,6 +22,9 @@ Usage: python src/02_build_dataset.py --raw data/raw_entries.json --out data/ent
 """
 import argparse, json, re
 import numpy as np, pandas as pd
+import sys as _sys
+if hasattr(_sys.stdout, 'reconfigure'):
+    _sys.stdout.reconfigure(encoding='utf-8', errors='replace')  # Windows consoles
 
 IG_DESC = re.compile(r'antibod|\bfab\b|fab fragment|immunoglobulin|nanobod|\bvhh\b|scfv|heavy chain|light chain|'
                      r't[- ]cell receptor|\bigg|\bige\b|\bigm\b|\bigA\b|sybody|monobody|fv fragment', re.I)
@@ -132,7 +135,7 @@ def main():
     ap.add_argument('--raw', default='data/raw_entries.json')
     ap.add_argument('--out', default='data/entries_table.csv')
     a = ap.parse_args()
-    rows = [r for r in map(entry_row, json.load(open(a.raw))) if r]
+    rows = [r for r in map(entry_row, json.load(open(a.raw, encoding='utf-8'))) if r]
     df = pd.DataFrame(rows)
     df['cls'] = np.where(df.helix >= 0.5, 'helix-rich', np.where(df.sheet >= 0.5, 'β-rich', 'mixed'))
     df.to_csv(a.out, index=False)

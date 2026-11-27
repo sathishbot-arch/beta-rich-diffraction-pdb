@@ -10,6 +10,9 @@ Usage: python src/06_r2_decomposition.py --table data/entries_table.csv --out ou
 import argparse,os,sys,json,numpy as np,pandas as pd,statsmodels.formula.api as smf
 sys.path.insert(0,os.path.dirname(__file__))
 from common import prepare, regression_frame, dedup, F_ADJUSTED
+import sys as _sys
+if hasattr(_sys.stdout, 'reconfigure'):
+    _sys.stdout.reconfigure(encoding='utf-8', errors='replace')  # Windows consoles
 BLOCKS={'Fold class':'C(cls)','Deposition year':'bs(yr,df=5)','Phasing method':'C(meth)',
  'Size (log MW, chains, chain length)':'logmw + lognch + loglen','Molecular weight alone':'logmw',
  'Oligomeric state':'C(olig)','Space group':'C(sgc)','Solvent content (Matthews)':'matthews',
@@ -34,7 +37,7 @@ df=prepare(pd.read_csv(a.table))
 print('fold alone on all rows',r2(df,'C(cls)'),len(df))
 res={'all':run(regression_frame(df)),'dedup30':run(regression_frame(dedup(df,'c30',0)))}
 os.makedirs(os.path.dirname(a.out) or '.',exist_ok=True)
-json.dump(res,open(a.out,'w'),indent=1)
+json.dump(res,open(a.out,'w',encoding='utf-8'),indent=1)
 for k,v in res.items():
     print(k,'N',v['N'],'full %.4f'%v['full'])
     for b in BLOCKS: print('  %-38s single %.4f  drop %s'%(b,v['single'][b],'%.4f'%v['drop_one'][b] if b in v['drop_one'] else '-'))

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Step 5 - Figure 1: resolution by secondary-structure class (violin + box), 300 dpi PNG.
+"""Step 5 - Figure 1: resolution by secondary-structure class (violin + box), PNG (600 dpi by default).
 
 Panel A: all entries. Panel B: one random entry per 30% sequence-identity cluster (seed 0,
 the same representatives as 'dedup30' in step 3). Values above 4.5 A are drawn at 4.5 A;
@@ -13,6 +13,9 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 sys.path.insert(0, os.path.dirname(__file__))
 from common import CLASSES, dedup
+import sys as _sys
+if hasattr(_sys.stdout, 'reconfigure'):
+    _sys.stdout.reconfigure(encoding='utf-8', errors='replace')  # Windows consoles
 
 COLORS = {'helix-rich': '#d1495b', 'mixed': '#8d8d8d', 'β-rich': '#00798c'}
 
@@ -21,6 +24,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--table', default='data/entries_table.csv')
     ap.add_argument('--out', default='outputs/Fig1_resolution_by_ss_class.png')
+    ap.add_argument('--dpi', type=int, default=600, help='v1.0 used 300 dpi; 600 dpi suits journal graphics requirements')
     a = ap.parse_args()
     df = pd.read_csv(a.table)
     d30 = dedup(df, 'c30', 0)
@@ -42,7 +46,7 @@ def main():
              'β-rich: ≥50% strand residues (RCSB PROMOTIF annotations).', ha='center', fontsize=7.5)
     plt.tight_layout(rect=(0, 0.03, 1, 1))
     os.makedirs(os.path.dirname(a.out) or '.', exist_ok=True)
-    plt.savefig(a.out, dpi=300)
+    plt.savefig(a.out, dpi=a.dpi)
     print('figure ->', a.out)
 
 

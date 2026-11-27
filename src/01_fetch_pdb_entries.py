@@ -23,6 +23,9 @@ The PDB grows every week, so a fresh fetch will not give exactly the published n
 import argparse, json, random, time
 from concurrent.futures import ThreadPoolExecutor
 import requests
+import sys as _sys
+if hasattr(_sys.stdout, 'reconfigure'):
+    _sys.stdout.reconfigure(encoding='utf-8', errors='replace')  # Windows consoles
 
 GRAPHQL_URL = "https://data.rcsb.org/graphql"
 SEARCH_URL = "https://search.rcsb.org/rcsbsearch/v2/query"
@@ -93,7 +96,7 @@ def main():
     ap.add_argument("--batch", type=int, default=100)
     a = ap.parse_args()
 
-    ids = json.load(open(a.ids_file)) if a.ids_file else list_xray_ids()
+    ids = json.load(open(a.ids_file, encoding='utf-8')) if a.ids_file else list_xray_ids()
     print("X-ray entry IDs:", len(ids), flush=True)
     if a.sample:
         random.seed(2026)
@@ -109,7 +112,7 @@ def main():
                 print(f"batch {k}/{len(batches)}  entries {len(out)}", flush=True)
     import os
     os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
-    json.dump(out, open(a.out, "w"))
+    json.dump(out, open(a.out, "w", encoding='utf-8'))
     print("done", len(out), "entries ->", a.out, time.strftime("%Y-%m-%d %H:%M %Z"))
 
 

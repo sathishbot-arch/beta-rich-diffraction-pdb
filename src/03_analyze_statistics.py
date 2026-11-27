@@ -23,6 +23,9 @@ import argparse, json, os, sys
 import numpy as np, pandas as pd, scipy.stats as S, statsmodels.formula.api as smf
 sys.path.insert(0, os.path.dirname(__file__))
 from common import CLASSES, F_UNADJUSTED, F_ADJUSTED, prepare, dedup
+import sys as _sys
+if hasattr(_sys.stdout, 'reconfigure'):
+    _sys.stdout.reconfigure(encoding='utf-8', errors='replace')  # Windows consoles
 
 rng = np.random.default_rng(1)   # NB: draw order matters for exact reproduction of the bootstrap CIs
 BETA = 'C(cls)[T.β-rich]'
@@ -186,7 +189,7 @@ def main():
                           sheet_res_weighted=round((df.sheet * df.nres).sum() / df.nres.sum(), 3))
 
     os.makedirs(os.path.dirname(a.out) or '.', exist_ok=True)
-    json.dump(out, open(a.out, 'w'), indent=1, ensure_ascii=False, default=str)
+    json.dump(out, open(a.out, 'w', encoding='utf-8'), indent=1, ensure_ascii=False, default=str)
     s = out['summary_all']; t = out['tests_all']['helix-rich vs β-rich']; d30 = out['summary_dedup30']
     print(f"N={out['N_total']}  medians helix/mixed/beta = {s['helix-rich']['median']}/{s['mixed']['median']}/{s['β-rich']['median']} A")
     print(f"Cliff's delta {t['cliffs_delta']}  HL {t['HL_shift_A']} A  MWU p={t['MWU_p']:.1e}")

@@ -1,6 +1,9 @@
 """Shared definitions for steps 3-5: class order, covariate preparation, model formulas, dedup."""
 import numpy as np
 import pandas as pd
+import sys as _sys
+if hasattr(_sys.stdout, 'reconfigure'):
+    _sys.stdout.reconfigure(encoding='utf-8', errors='replace')  # Windows consoles
 
 CLASSES = ['helix-rich', 'mixed', 'β-rich']
 
