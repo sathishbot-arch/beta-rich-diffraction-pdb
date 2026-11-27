@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1.1 (re-release of v1.1.0)
+
+The v1.1.0 release on GitHub and Zenodo missed the updated `src/`, `expected_results/`, `figures/` and `tests/` folders because of an upload error. v1.1.1 contains the complete code and expected outputs that produced the numbers in the manuscript. There are no other changes.
+
 ## v1.1.0 (pre-submission revision)
 
 Steps 1–6 and every number in `expected_results/` are unchanged. New steps:

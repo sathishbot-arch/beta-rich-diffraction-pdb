@@ -1,5 +1,7 @@
 # β-rich vs helix-rich protein crystal structures: resolution across the PDB
 
+[![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24601243.svg)](https://doi.org/10.5281/zenodo.24601243)
+
 This is the analysis code for a short communication. It asks whether the secondary-structure make-up of a protein relates to the resolution of its X-ray crystal structure, across the whole Protein Data Bank (PDB). Every X-ray entry is classified as helix-rich, β-rich or mixed. The script then compares their reported resolutions with non-parametric tests and effect sizes, removes sequence redundancy, and adjusts for confounders with regression.
 
 **Main finding (27 Nov 2026 snapshot):** β-rich entries have slightly better reported resolution than helix-rich ones, about 0.1 Å or roughly 4–6% at 2 Å. The effect survives 30% sequence-identity deduplication and adjustment for size, oligomeric state, space group, solvent content, era, phasing method, organism, expression host, membrane proteins and antibodies. It is small, concentrated in small monomeric proteins, and its mechanism is untested.
@@ -65,6 +67,10 @@ python src/01_fetch_pdb_entries.py --out data/raw_test.json --limit 200
 ```
 
 Outputs go to `outputs/`: `results.json`, `cluster_robust.json`, `r2_decomposition.json`, `Fig1_resolution_by_ss_class.png`, and from v1.1 `extended_results.json`, `Fig2_effect_by_subgroup.png`, `crystal_contacts.csv` and `crystal_contacts_summary.json`.
+
+### Using the archived input data
+
+The exact input files for the published numbers are archived on Zenodo (https://doi.org/10.5281/zenodo.24601243, CC0 1.0). Download `pdb_snapshot_27nov2026.zip`, unzip `raw_entries.json` and `raw_extra.json` into `data/`, and run with `SKIP_FETCH=1 SKIP_EXTRA_FETCH=1 ./run_all.sh` (Windows: `.\run_all.ps1 -SkipFetch -SkipExtraFetch`). This reproduces `expected_results/` without a new download.
 
 ### Windows (PowerShell)
 
