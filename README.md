@@ -36,9 +36,10 @@ src/03_analyze_statistics.py        medians, IQR, Mann-Whitney, KS, Kruskal-Wall
                                     adjusted / median regression, R-free sensitivity, subgroups
 src/04_cluster_robust_regression.py SEs clustered on 30% sequence clusters; class x MW interaction
 src/05_make_figure.py               Figure 1 (violin + box, all entries and 30%-cluster set)
+src/06_r2_decomposition.py          R² of each factor alone and drop-one ΔR² (Table S2)
 src/common.py                       shared covariate preparation, model formulas, dedup helper
 run_all.sh                          runs steps 1-5
-expected_results/                   results.json, cluster_robust.json from the 26 Nov 2026 run
+expected_results/                   results.json, cluster_robust.json, r2_decomposition.json from the 26 Nov 2026 run
 figures/                            Fig1_resolution_by_ss_class.png (300 dpi)
 ```
 

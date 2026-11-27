@@ -12,4 +12,5 @@ fi
 "$PY" src/03_analyze_statistics.py --table data/entries_table.csv --out outputs/results.json
 "$PY" src/04_cluster_robust_regression.py --table data/entries_table.csv --out outputs/cluster_robust.json
 "$PY" src/05_make_figure.py --table data/entries_table.csv --out outputs/Fig1_resolution_by_ss_class.png
+"$PY" src/06_r2_decomposition.py --table data/entries_table.csv --out outputs/r2_decomposition.json
 echo "All done. Compare outputs/ with expected_results/."
