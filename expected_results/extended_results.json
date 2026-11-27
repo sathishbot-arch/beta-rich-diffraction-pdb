@@ -1,0 +1,532 @@
+{
+ "N_total": 205624,
+ "A_continuous": {
+  "spearman_all": {
+   "N": 205624,
+   "sheet_rho": -0.0894,
+   "sheet_p": 0.0,
+   "helix_rho": 0.0253,
+   "helix_p": 2.07367166879145e-30
+  },
+  "spearman_dedup30": {
+   "N": 23656,
+   "sheet_rho": -0.1167,
+   "sheet_p": 1.6420107094206283e-72,
+   "helix_rho": 0.0515,
+   "helix_p": 2.3726640119815912e-15
+  },
+  "adjusted_per_10pp_strand": {
+   "N": 202757,
+   "effect_pct": -2.06,
+   "CI95": [
+    -2.36,
+    -1.77
+   ],
+   "p": 1.8445737311796727e-41
+  },
+  "adjusted_per_10pp_helix": {
+   "N": 202757,
+   "effect_pct": -0.98,
+   "CI95": [
+    -1.18,
+    -0.77
+   ],
+   "p": 1.6508209602413e-20
+  },
+  "adjusted_per_10pp_strand_cluster": {
+   "N": 202757,
+   "effect_pct": -2.06,
+   "CI95": [
+    -2.59,
+    -1.53
+   ],
+   "p": 4.7962328093501767e-14
+  },
+  "median_res_by_strand_bin": {
+   "(-0.001, 0.1]": {
+    "N": 38954,
+    "median": 2.099
+   },
+   "(0.1, 0.2]": {
+    "N": 66140,
+    "median": 2.05
+   },
+   "(0.2, 0.3]": {
+    "N": 40513,
+    "median": 2.003
+   },
+   "(0.3, 0.4]": {
+    "N": 24290,
+    "median": 1.95
+   },
+   "(0.4, 0.5]": {
+    "N": 15538,
+    "median": 2.0
+   },
+   "(0.5, 1.0]": {
+    "N": 20050,
+    "median": 1.92
+   }
+  }
+ },
+ "B_thresholds": {
+  "0.40": {
+   "nH": 109350,
+   "nB": 35685,
+   "medH": 2.01,
+   "medB": 1.95,
+   "cliffs_delta": 0.088,
+   "adjusted": {
+    "N": 202757,
+    "effect_pct": -2.94,
+    "CI95": [
+     -3.21,
+     -2.67
+    ],
+    "p": 1.3793382103346008e-95
+   },
+   "dedup30": {
+    "nH": 12616,
+    "nB": 3552,
+    "medH": 2.1,
+    "medB": 2.0,
+    "cliffs_delta": 0.127
+   }
+  },
+  "0.50": {
+   "nH": 62978,
+   "nB": 20386,
+   "medH": 2.0,
+   "medB": 1.92,
+   "cliffs_delta": 0.104,
+   "adjusted": {
+    "N": 202757,
+    "effect_pct": -4.58,
+    "CI95": [
+     -4.94,
+     -4.23
+    ],
+    "p": 3.4715917103826335e-137
+   },
+   "dedup30": {
+    "nH": 7630,
+    "nB": 1697,
+    "medH": 2.1,
+    "medB": 1.963,
+    "cliffs_delta": 0.177
+   }
+  },
+  "0.60": {
+   "nH": 29900,
+   "nB": 8621,
+   "medH": 2.028,
+   "medB": 1.88,
+   "cliffs_delta": 0.219,
+   "adjusted": {
+    "N": 202757,
+    "effect_pct": -7.42,
+    "CI95": [
+     -7.9,
+     -6.94
+    ],
+    "p": 8.295548676520848e-185
+   },
+   "dedup30": {
+    "nH": 4367,
+    "nB": 716,
+    "medH": 2.11,
+    "medB": 1.95,
+    "cliffs_delta": 0.237
+   }
+  }
+ },
+ "C_modelled_residues": {
+  "reclassified": {
+   "nH": 76414,
+   "nB": 24526,
+   "medH": 2.021,
+   "medB": 1.95,
+   "cliffs_delta": 0.104
+  },
+  "reclassified_adjusted": {
+   "N": 202757,
+   "effect_pct": -4.33,
+   "CI95": [
+    -4.66,
+    -4.01
+   ],
+   "p": 8.704228122806075e-144
+  },
+  "n_changed_class": 17576,
+  "original_classes_plus_unobs_covariate": {
+   "N": 202757,
+   "effect_pct": -3.96,
+   "CI95": [
+    -4.31,
+    -3.61
+   ],
+   "p": 1.5044088571655795e-104
+  },
+  "median_unobs_by_class": {
+   "helix-rich": 0.032,
+   "mixed": 0.046,
+   "β-rich": 0.02
+  }
+ },
+ "D_CATH": {
+  "crosstab_promotif_vs_cath": {
+   "alpha beta": {
+    "helix-rich": 12862,
+    "mixed": 44483,
+    "β-rich": 1378
+   },
+   "few SS": {
+    "helix-rich": 52,
+    "mixed": 177,
+    "β-rich": 0
+   },
+   "mainly alpha": {
+    "helix-rich": 19537,
+    "mixed": 2390,
+    "β-rich": 1
+   },
+   "mainly beta": {
+    "helix-rich": 102,
+    "mixed": 15729,
+    "β-rich": 11690
+   },
+   "mixed CATH": {
+    "helix-rich": 8760,
+    "mixed": 20824,
+    "β-rich": 1784
+   },
+   "none": {
+    "helix-rich": 21666,
+    "mixed": 38656,
+    "β-rich": 5533
+   }
+  },
+  "mainly_beta_vs_mainly_alpha": {
+   "nH": 21928,
+   "nB": 27521,
+   "medH": 2.0,
+   "medB": 1.96,
+   "cliffs_delta": 0.068
+  },
+  "adjusted": {
+   "N": 202757,
+   "effect_pct": -4.81,
+   "CI95": [
+    -5.17,
+    -4.44
+   ],
+   "p": 5.0699119439201e-143
+  },
+  "dedup30": {
+   "nH": 2563,
+   "nB": 2674,
+   "medH": 2.1,
+   "medB": 2.0,
+   "cliffs_delta": 0.111
+  },
+  "both_methods_agree": {
+   "nH": 19537,
+   "nB": 11690,
+   "medH": 2.0,
+   "medB": 1.95,
+   "cliffs_delta": 0.095
+  }
+ },
+ "E_WilsonB": {
+  "N_with_wilsonB": 87426,
+  "pct_with_wilsonB": 42.5,
+  "by_class": {
+   "helix-rich": {
+    "N": 27698,
+    "median": 28.4
+   },
+   "mixed": {
+    "N": 51255,
+    "median": 29.4
+   },
+   "β-rich": {
+    "N": 8473,
+    "median": 26.3
+   }
+  },
+  "cliffs_delta_wilsonB": 0.08,
+  "resolution_same_subset": {
+   "nH": 27698,
+   "nB": 8473,
+   "medH": 2.0,
+   "medB": 1.95,
+   "cliffs_delta": 0.063
+  },
+  "adjusted_logWilsonB": {
+   "N": 86263,
+   "effect_pct": -10.73,
+   "CI95": [
+    -11.91,
+    -9.52
+   ],
+   "p": 6.391343365565086e-62
+  },
+  "adjusted_logWilsonB_plus_logres": {
+   "N": 86263,
+   "effect_pct": -3.82,
+   "CI95": [
+    -4.74,
+    -2.89
+   ],
+   "p": 2.2370033827354245e-15
+  },
+  "adjusted_logres_same_subset": {
+   "N": 86263,
+   "effect_pct": -4.29,
+   "CI95": [
+    -4.84,
+    -3.74
+   ],
+   "p": 3.55860906509429e-50
+  }
+ },
+ "F_data_collection": {
+  "counts_temp": {
+   "cryo": 186482,
+   "room": 11781,
+   "unreported": 7361
+  },
+  "counts_source": {
+   "synchrotron": 174120,
+   "home source": 26009,
+   "unreported": 4401,
+   "XFEL": 1041,
+   "other": 53
+  },
+  "adjusted_plus_temp_source": {
+   "N": 202757,
+   "effect_pct": -4.45,
+   "CI95": [
+    -4.79,
+    -4.1
+   ],
+   "p": 1.8378935703015054e-134
+  },
+  "cryo_synchrotron_only": {
+   "nH": 51167,
+   "nB": 16564,
+   "medH": 2.0,
+   "medB": 1.9,
+   "cliffs_delta": 0.12,
+   "adjusted": {
+    "N": 163582,
+    "effect_pct": -5.21,
+    "CI95": [
+     -5.6,
+     -4.81
+    ],
+    "p": 2.121468654494543e-140
+   }
+  }
+ },
+ "G_mediators": {
+  "direct_effect_full_model": {
+   "N": 202757,
+   "effect_pct": -4.58,
+   "CI95": [
+    -4.94,
+    -4.23
+   ],
+   "p": 3.618536065030337e-137
+  },
+  "total_effect_without_matthews_spacegroup": {
+   "N": 202757,
+   "effect_pct": -5.7,
+   "CI95": [
+    -6.07,
+    -5.32
+   ],
+   "p": 1.6799372513148593e-183
+  }
+ },
+ "H_pilot_excluded": {
+  "status": "not run: no --pilot-ids file given"
+ },
+ "I_bootstrap": {
+  "B": 2000,
+  "cliffs_delta_all": {
+   "value": 0.104,
+   "CI95": [
+    0.095,
+    0.113
+   ]
+  },
+  "cliffs_delta_dedup30": {
+   "value": 0.177,
+   "CI95": [
+    0.147,
+    0.207
+   ]
+  },
+  "HL_shift_dedup30_A": {
+   "value": 0.15,
+   "CI95": [
+    0.13,
+    0.198
+   ]
+  },
+  "note": "The full-set HL shift CI is not re-estimated: resolutions are reported in 0.01 A steps and the full-set shift is the same 0.10 A in almost every resample."
+ },
+ "J_subgroups": [
+  {
+   "group": "All entries",
+   "nH": 62979,
+   "nB": 20386,
+   "delta": 0.104,
+   "CI95": [
+    0.095,
+    0.114
+   ]
+  },
+  {
+   "group": "One per 30% cluster",
+   "nH": 7631,
+   "nB": 1697,
+   "delta": 0.177,
+   "CI95": [
+    0.149,
+    0.207
+   ]
+  },
+  {
+   "group": "Without antibodies",
+   "nH": 62659,
+   "nB": 14013,
+   "delta": 0.238,
+   "CI95": [
+    0.228,
+    0.249
+   ]
+  },
+  {
+   "group": "Monomer",
+   "nH": 27582,
+   "nB": 7924,
+   "delta": 0.227,
+   "CI95": [
+    0.212,
+    0.241
+   ]
+  },
+  {
+   "group": "Homo-oligomer",
+   "nH": 25402,
+   "nB": 5773,
+   "delta": 0.172,
+   "CI95": [
+    0.155,
+    0.189
+   ]
+  },
+  {
+   "group": "Hetero-oligomer",
+   "nH": 9975,
+   "nB": 6686,
+   "delta": 0.014,
+   "CI95": [
+    -0.003,
+    0.032
+   ]
+  },
+  {
+   "group": "MW lowest third",
+   "nH": 22056,
+   "nB": 8821,
+   "delta": 0.15,
+   "CI95": [
+    0.136,
+    0.164
+   ]
+  },
+  {
+   "group": "MW middle third",
+   "nH": 20806,
+   "nB": 6300,
+   "delta": 0.064,
+   "CI95": [
+    0.048,
+    0.081
+   ]
+  },
+  {
+   "group": "MW highest third",
+   "nH": 20117,
+   "nB": 5265,
+   "delta": -0.053,
+   "CI95": [
+    -0.07,
+    -0.036
+   ]
+  },
+  {
+   "group": "Deposited before 2000",
+   "nH": 2123,
+   "nB": 745,
+   "delta": -0.014,
+   "CI95": [
+    -0.061,
+    0.036
+   ]
+  },
+  {
+   "group": "2000-2009",
+   "nH": 13548,
+   "nB": 4142,
+   "delta": 0.136,
+   "CI95": [
+    0.117,
+    0.155
+   ]
+  },
+  {
+   "group": "2010-2019",
+   "nH": 28265,
+   "nB": 9393,
+   "delta": 0.14,
+   "CI95": [
+    0.126,
+    0.154
+   ]
+  },
+  {
+   "group": "2020 onwards",
+   "nH": 19043,
+   "nB": 6106,
+   "delta": 0.046,
+   "CI95": [
+    0.03,
+    0.063
+   ]
+  },
+  {
+   "group": "MR-phased",
+   "nH": 47597,
+   "nB": 16887,
+   "delta": 0.104,
+   "CI95": [
+    0.094,
+    0.114
+   ]
+  },
+  {
+   "group": "SAD/MAD-phased",
+   "nH": 6501,
+   "nB": 1151,
+   "delta": 0.185,
+   "CI95": [
+    0.15,
+    0.22
+   ]
+  }
+ ]
+}

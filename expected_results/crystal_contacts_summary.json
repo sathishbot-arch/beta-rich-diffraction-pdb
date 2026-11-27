@@ -1,0 +1,60 @@
+{
+ "n_attempted": 2289,
+ "n_ok": 2289,
+ "skipped_reasons": {},
+ "by_class": {
+  "helix-rich": {
+   "N": 1500,
+   "median_res": 1.9,
+   "median_contact_per100": 19.56,
+   "pooled_strand_share_contacts": 0.05,
+   "pooled_strand_share_exposed": 0.051,
+   "strand_enrichment_in_contacts": 0.978,
+   "pooled_helix_share_contacts": 0.643,
+   "pooled_helix_share_exposed": 0.635,
+   "helix_enrichment_in_contacts": 1.012,
+   "spearman_contact_density_vs_res": [
+    -0.212,
+    9.265754807240165e-17
+   ]
+  },
+  "β-rich": {
+   "N": 789,
+   "median_res": 1.78,
+   "median_contact_per100": 23.19,
+   "pooled_strand_share_contacts": 0.367,
+   "pooled_strand_share_exposed": 0.354,
+   "strand_enrichment_in_contacts": 1.037,
+   "pooled_helix_share_contacts": 0.119,
+   "pooled_helix_share_exposed": 0.12,
+   "helix_enrichment_in_contacts": 0.987,
+   "spearman_contact_density_vs_res": [
+    -0.186,
+    1.49081359322767e-07
+   ]
+  }
+ },
+ "contact_density_MWU_p": 1.6050184087676527e-09,
+ "contact_density_cliffs_delta_beta_gt_helix": 0.153,
+ "class_effect_pct_without_contacts": {
+  "effect": -4.69,
+  "CI95": [
+   -6.58,
+   -2.77
+  ]
+ },
+ "class_effect_pct_with_contacts": {
+  "effect": -4.55,
+  "CI95": [
+   -6.44,
+   -2.63
+  ]
+ },
+ "contact_density_coef_pct_per_unit": {
+  "effect": 0.1,
+  "CI95": [
+   -0.02,
+   0.22
+  ]
+ }
+}
