@@ -9,6 +9,14 @@ authors:
     affiliation: "CICATA Altamira, Instituto Politécnico Nacional"
     orcid: "https://orcid.org/0000-0001-5145-6962"
 version: 1.1.1
+doi: 10.5281/zenodo.24603253
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24603253
+    description: "Software release v1.1.1 (Zenodo)"
+  - type: doi
+    value: 10.5281/zenodo.24601243
+    description: "Input data: RCSB PDB X-ray snapshot of 27 November 2026 (Zenodo, CC0 1.0)"
 date-released: 2026-11-27
 license: MIT
 repository-code: "https://github.com/sathishbot-arch/beta-rich-diffraction-pdb"

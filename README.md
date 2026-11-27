@@ -1,6 +1,6 @@
 # β-rich vs helix-rich protein crystal structures: resolution across the PDB
 
-[![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24601243.svg)](https://doi.org/10.5281/zenodo.24601243)
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24603253.svg)](https://doi.org/10.5281/zenodo.24603253) [![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24601243.svg)](https://doi.org/10.5281/zenodo.24601243)
 
 This is the analysis code for a short communication. It asks whether the secondary-structure make-up of a protein relates to the resolution of its X-ray crystal structure, across the whole Protein Data Bank (PDB). Every X-ray entry is classified as helix-rich, β-rich or mixed. The script then compares their reported resolutions with non-parametric tests and effect sizes, removes sequence redundancy, and adjusts for confounders with regression.
 
