@@ -1,0 +1,10 @@
+# Placeholder - complete author list, DOI and publication details on acceptance.
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "beta-rich-diffraction-pdb: resolution of beta-rich vs helix-rich protein crystal structures across the PDB"
+authors:
+  - name: "The authors"
+date-released: 2026-11-26
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/sathishbot-arch/beta-rich-diffraction-pdb"

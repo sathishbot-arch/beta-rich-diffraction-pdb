@@ -1,0 +1,22 @@
+{
+ "cluster_robust_adjusted": {
+  "N": 202757,
+  "n_clusters": 23396,
+  "beta_vs_helix_pct": -4.6,
+  "CI95": [
+   -6.66,
+   -2.5
+  ],
+  "p": 2.271347133404607e-05
+ },
+ "class_x_logMW_interaction": {
+  "beta_main": -0.12986629022855722,
+  "beta_x_logmw": 0.02189116391018924,
+  "p_interaction": 5.556594502378634e-22,
+  "implied_pct_at_kDa": {
+   "20": -6.23,
+   "53": -4.2,
+   "170": -1.73
+  }
+ }
+}
