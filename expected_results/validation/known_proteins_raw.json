@@ -1,0 +1,855 @@
+[
+{
+"rcsb_id": "5P21",
+"rcsb_entry_info": {
+"resolution_combined": [
+1.35
+],
+"molecular_weight": 19.42,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 1
+},
+"rcsb_accession_info": {
+"deposit_date": "1990-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 166
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "C-H-RAS P21 PROTEIN"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "SHEET",
+"coverage": 0.2651
+},
+{
+"type": "HELIX_P",
+"coverage": 0.3675
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "4AKE",
+"rcsb_entry_info": {
+"resolution_combined": [
+2.2
+],
+"molecular_weight": 47.24,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 2
+},
+"rcsb_accession_info": {
+"deposit_date": "1995-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 214
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "ADENYLATE KINASE"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "HELIX_P",
+"coverage": 0.5093
+},
+{
+"type": "SHEET",
+"coverage": 0.1449
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "3CNA",
+"rcsb_entry_info": {
+"resolution_combined": [
+2.4
+],
+"molecular_weight": 25.69,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 1
+},
+"rcsb_accession_info": {
+"deposit_date": "1976-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 237
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "CONCANAVALIN A"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "SHEET",
+"coverage": 0.4979
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "2SOD",
+"rcsb_entry_info": {
+"resolution_combined": [
+2
+],
+"molecular_weight": 62.91,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 4
+},
+"rcsb_accession_info": {
+"deposit_date": "1980-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 152
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "COPPER,ZINC SUPEROXIDE DISMUTASE"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "HELIX_P",
+"coverage": 0.0329
+},
+{
+"type": "SHEET",
+"coverage": 0.4013
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "2LZM",
+"rcsb_entry_info": {
+"resolution_combined": [
+1.7
+],
+"molecular_weight": 18.66,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 1
+},
+"rcsb_accession_info": {
+"deposit_date": "1986-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 164
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "T4 LYSOZYME"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "HELIX_P",
+"coverage": 0.6524
+},
+{
+"type": "SHEET",
+"coverage": 0.1098
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "2DN2",
+"rcsb_entry_info": {
+"resolution_combined": [
+1.25
+],
+"molecular_weight": 64.55,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 4
+},
+"rcsb_accession_info": {
+"deposit_date": "2006-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 146
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "Hemoglobin beta subunit"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "HELIX_P",
+"coverage": 0.8836
+}
+]
+}
+]
+},
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 141
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "Hemoglobin alpha subunit"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "HELIX_P",
+"coverage": 0.8369
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "1UBQ",
+"rcsb_entry_info": {
+"resolution_combined": [
+1.8
+],
+"molecular_weight": 8.58,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 1
+},
+"rcsb_accession_info": {
+"deposit_date": "1987-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 76
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "UBIQUITIN"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "HELIX_P",
+"coverage": 0.2105
+},
+{
+"type": "SHEET",
+"coverage": 0.4342
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "1TIM",
+"rcsb_entry_info": {
+"resolution_combined": [
+2.5
+],
+"molecular_weight": 53.16,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 2
+},
+"rcsb_accession_info": {
+"deposit_date": "1976-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 247
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "TRIOSEPHOSPHATE ISOMERASE"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "SHEET",
+"coverage": 0.2308
+},
+{
+"type": "HELIX_P",
+"coverage": 0.5627
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "1TEN",
+"rcsb_entry_info": {
+"resolution_combined": [
+1.8
+],
+"molecular_weight": 10.06,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 1
+},
+"rcsb_accession_info": {
+"deposit_date": "1992-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 90
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "TENASCIN"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "SHEET",
+"coverage": 0.8
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "1STP",
+"rcsb_entry_info": {
+"resolution_combined": [
+2.6
+],
+"molecular_weight": 16.75,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 1
+},
+"rcsb_accession_info": {
+"deposit_date": "1992-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 159
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "STREPTAVIDIN COMPLEX WITH BIOTIN"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "UNOBSERVED_RESIDUE_XYZ",
+"coverage": 0.239
+},
+{
+"type": "HELIX_P",
+"coverage": 0.0818
+},
+{
+"type": "SHEET",
+"coverage": 0.4528
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "1RX2",
+"rcsb_entry_info": {
+"resolution_combined": [
+1.8
+],
+"molecular_weight": 19.34,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 1
+},
+"rcsb_accession_info": {
+"deposit_date": "1996-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 159
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "DIHYDROFOLATE REDUCTASE"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "HELIX_P",
+"coverage": 0.2264
+},
+{
+"type": "SHEET",
+"coverage": 0.2641
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "1ROP",
+"rcsb_entry_info": {
+"resolution_combined": [
+1.7
+],
+"molecular_weight": 7.24,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 1
+},
+"rcsb_accession_info": {
+"deposit_date": "1991-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 63
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "ROP PROTEIN"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "HELIX_P",
+"coverage": 0.873
+},
+{
+"type": "UNOBSERVED_RESIDUE_XYZ",
+"coverage": 0.1111
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "1LYZ",
+"rcsb_entry_info": {
+"resolution_combined": [
+2
+],
+"molecular_weight": 14.33,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 1
+},
+"rcsb_accession_info": {
+"deposit_date": "1975-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 129
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "HEN EGG WHITE LYSOZYME"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "HELIX_P",
+"coverage": 0.2713
+},
+{
+"type": "SHEET",
+"coverage": 0.155
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "1IGT",
+"rcsb_entry_info": {
+"resolution_combined": [
+2.8
+],
+"molecular_weight": 148.68,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 4
+},
+"rcsb_accession_info": {
+"deposit_date": "1996-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 444
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "IGG2A INTACT ANTIBODY - MAB231"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "HELIX_P",
+"coverage": 0.0833
+},
+{
+"type": "SHEET",
+"coverage": 0.4032
+}
+]
+}
+]
+},
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 214
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "IGG2A INTACT ANTIBODY - MAB231"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "HELIX_P",
+"coverage": 0.0794
+},
+{
+"type": "SHEET",
+"coverage": 0.4159
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "1F41",
+"rcsb_entry_info": {
+"resolution_combined": [
+1.3
+],
+"molecular_weight": 27.55,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 2
+},
+"rcsb_accession_info": {
+"deposit_date": "2000-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 127
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "TRANSTHYRETIN"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "HELIX_P",
+"coverage": 0.0709
+},
+{
+"type": "UNOBSERVED_RESIDUE_XYZ",
+"coverage": 0.0945
+},
+{
+"type": "SHEET",
+"coverage": 0.5354
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "1EMA",
+"rcsb_entry_info": {
+"resolution_combined": [
+1.9
+],
+"molecular_weight": 27.23,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 1
+},
+"rcsb_accession_info": {
+"deposit_date": "1996-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 236
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "GREEN FLUORESCENT PR"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "SHEET",
+"coverage": 0.4534
+},
+{
+"type": "UNOBSERVED_RESIDUE_XYZ",
+"coverage": 0.0424
+},
+{
+"type": "HELIX_P",
+"coverage": 0.0678
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "1CLL",
+"rcsb_entry_info": {
+"resolution_combined": [
+1.7
+],
+"molecular_weight": 16.93,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 1
+},
+"rcsb_accession_info": {
+"deposit_date": "1992-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 148
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "CALMODULIN"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "SHEET",
+"coverage": 0.0811
+},
+{
+"type": "HELIX_P",
+"coverage": 0.6284
+},
+{
+"type": "UNOBSERVED_RESIDUE_XYZ",
+"coverage": 0.027
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "1CBS",
+"rcsb_entry_info": {
+"resolution_combined": [
+1.8
+],
+"molecular_weight": 15.88,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 1
+},
+"rcsb_accession_info": {
+"deposit_date": "1994-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 137
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "CELLULAR RETINOIC AC"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "HELIX_P",
+"coverage": 0.1606
+},
+{
+"type": "SHEET",
+"coverage": 0.5474
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "1C3W",
+"rcsb_entry_info": {
+"resolution_combined": [
+1.55
+],
+"molecular_weight": 33.32,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 1
+},
+"rcsb_accession_info": {
+"deposit_date": "1999-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 222
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "BACTERIORHODOPSIN (G"
+},
+"rcsb_polymer_entity_annotation": [
+{
+"type": "mpstruc",
+"name": ""
+},
+{
+"type": "PDBTM",
+"name": ""
+}
+],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "HELIX_P",
+"coverage": 0.8288
+},
+{
+"type": "SHEET",
+"coverage": 0.0541
+}
+]
+}
+]
+}
+]
+},
+{
+"rcsb_id": "1A6M",
+"rcsb_entry_info": {
+"resolution_combined": [
+1
+],
+"molecular_weight": 17.89,
+"polymer_entity_count_nucleic_acid": 0,
+"deposited_polymer_entity_instance_count": 1
+},
+"rcsb_accession_info": {
+"deposit_date": "1998-01-01T00:00:00Z"
+},
+"polymer_entities": [
+{
+"entity_poly": {
+"rcsb_entity_polymer_type": "Protein",
+"rcsb_sample_sequence_length": 151
+},
+"rcsb_polymer_entity": {
+"pdbx_description": "MYOGLOBIN"
+},
+"rcsb_polymer_entity_annotation": [],
+"polymer_entity_instances": [
+{
+"rcsb_polymer_instance_feature_summary": [
+{
+"type": "HELIX_P",
+"coverage": 0.8079
+}
+]
+}
+]
+}
+]
+}
+]

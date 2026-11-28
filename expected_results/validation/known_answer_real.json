@@ -1,0 +1,132 @@
+{
+ "table": "data/entries_table.csv (built from the Zenodo archive with tests/build_table_from_archive.py)",
+ "reps": 20,
+ "planted_-10": {
+  "truth_pct": -10,
+  "reps": 20,
+  "unadj_mean": -9.96,
+  "unadj_coverage": 0.85,
+  "unadj_p_lt_05": 1.0,
+  "adj_mean": -9.93,
+  "adj_sd": 0.23,
+  "adj_coverage": 0.9,
+  "adj_p_lt_05": 1.0
+ },
+ "checks": [
+  {
+   "name": "bias, truth -10%",
+   "passed": true,
+   "detail": "mean -9.93 vs -10"
+  },
+  {
+   "name": "95% CI coverage, truth -10%",
+   "passed": true,
+   "detail": "0.90"
+  },
+  {
+   "name": "bias, truth -5%",
+   "passed": true,
+   "detail": "mean -4.98 vs -5"
+  },
+  {
+   "name": "95% CI coverage, truth -5%",
+   "passed": true,
+   "detail": "1.00"
+  },
+  {
+   "name": "bias, truth -2%",
+   "passed": true,
+   "detail": "mean -1.99 vs -2"
+  },
+  {
+   "name": "95% CI coverage, truth -2%",
+   "passed": true,
+   "detail": "0.90"
+  },
+  {
+   "name": "bias, truth +0%",
+   "passed": true,
+   "detail": "mean +0.03 vs +0"
+  },
+  {
+   "name": "95% CI coverage, truth +0%",
+   "passed": true,
+   "detail": "1.00"
+  },
+  {
+   "name": "false-positive rate (no effect)",
+   "passed": true,
+   "detail": "0.00"
+  },
+  {
+   "name": "unadjusted model is biased by the confounder",
+   "passed": true,
+   "detail": "-14.78"
+  },
+  {
+   "name": "adjusted model removes the confounder",
+   "passed": true,
+   "detail": "-4.98"
+  },
+  {
+   "name": "Cliff's delta = brute force",
+   "passed": true,
+   "detail": "0.083350 vs 0.083350"
+  },
+  {
+   "name": "Hodges-Lehmann = exact median of all pairs",
+   "passed": true,
+   "detail": "0.060 vs 0.060"
+  },
+  {
+   "name": "every row follows the 0.50 rule",
+   "passed": true,
+   "detail": "0 mismatches"
+  }
+ ],
+ "planted_-5": {
+  "truth_pct": -5,
+  "reps": 20,
+  "unadj_mean": -5.01,
+  "unadj_coverage": 1.0,
+  "unadj_p_lt_05": 1.0,
+  "adj_mean": -4.98,
+  "adj_sd": 0.21,
+  "adj_coverage": 1.0,
+  "adj_p_lt_05": 1.0
+ },
+ "planted_-2": {
+  "truth_pct": -2,
+  "reps": 20,
+  "unadj_mean": -1.98,
+  "unadj_coverage": 0.9,
+  "unadj_p_lt_05": 1.0,
+  "adj_mean": -1.99,
+  "adj_sd": 0.23,
+  "adj_coverage": 0.9,
+  "adj_p_lt_05": 1.0
+ },
+ "planted_0": {
+  "truth_pct": 0,
+  "reps": 20,
+  "unadj_mean": 0.03,
+  "unadj_coverage": 1.0,
+  "unadj_p_lt_05": 0.0,
+  "adj_mean": 0.03,
+  "adj_sd": 0.17,
+  "adj_coverage": 1.0,
+  "adj_p_lt_05": 0.0
+ },
+ "confounded_-5": {
+  "truth_pct": -5,
+  "reps": 20,
+  "unadj_mean": -14.78,
+  "unadj_coverage": 0.0,
+  "unadj_p_lt_05": 1.0,
+  "adj_mean": -4.98,
+  "adj_sd": 0.39,
+  "adj_coverage": 0.95,
+  "adj_p_lt_05": 1.0
+ },
+ "all_passed": true
+}

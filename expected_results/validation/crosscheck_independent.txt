@@ -1,0 +1,27 @@
+1. Counts and medians per class
+  [PASS] N total                                    independent=205624       results.json=205624       tol=0
+  [PASS] N helix-rich                               independent=62979        results.json=62979        tol=0
+  [PASS] median resolution helix-rich (Å)           independent=2            results.json=2            tol=0.0005
+  [PASS] N mixed                                    independent=122259       results.json=122259       tol=0
+  [PASS] median resolution mixed (Å)                independent=2.02         results.json=2.02         tol=0.0005
+  [PASS] N β-rich                                   independent=20386        results.json=20386        tol=0
+  [PASS] median resolution β-rich (Å)               independent=1.92         results.json=1.92         tol=0.0005
+
+2. Helix-rich vs β-rich tests
+  [PASS] Cliff's delta                              independent=0.104428     results.json=0.104        tol=0.0005
+  [PASS] median difference (Å)                      independent=0.08         results.json=0.08         tol=0.0005
+  [PASS] Mann-Whitney log10(p)                      independent=-110.898     results.json=-110.898     tol=0.01
+  [PASS] Kruskal-Wallis H                           independent=1011.26      results.json=1011.26      tol=0.01
+
+3. Unadjusted regression of log(resolution) on class (numpy least squares + hand HC3)
+  [PASS] β-rich vs helix-rich (%)                   independent=-4.88302     results.json=-4.88        tol=0.006
+  [PASS] lower 95% CI (%)                           independent=-5.29868     results.json=-5.3         tol=0.006
+  [PASS] upper 95% CI (%)                           independent=-4.46553     results.json=-4.47        tol=0.006
+
+4. Adjusted regression (same covariates as common.py, solved with numpy, hand HC3)
+  [PASS] N in adjusted model                        independent=202757       results.json=202757       tol=0
+  [PASS] β-rich vs helix-rich, adjusted (%)         independent=-4.58381     results.json=-4.58        tol=0.006
+  [PASS] lower 95% CI (%)                           independent=-4.93516     results.json=-4.94        tol=0.006
+  [PASS] upper 95% CI (%)                           independent=-4.23116     results.json=-4.23        tol=0.006
+
+ALL CHECKS PASSED
