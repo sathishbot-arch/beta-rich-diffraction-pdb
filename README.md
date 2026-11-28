@@ -1,6 +1,6 @@
 # β-rich vs helix-rich protein crystal structures: resolution across the PDB
 
-[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24603253.svg)](https://doi.org/10.5281/zenodo.24603253) [![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24601243.svg)](https://doi.org/10.5281/zenodo.24601243)
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24600934.svg)](https://doi.org/10.5281/zenodo.24600934) [![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24601243.svg)](https://doi.org/10.5281/zenodo.24601243)
 
 This is the analysis code for a short communication. It asks whether the secondary-structure make-up of a protein relates to the resolution of its X-ray crystal structure, across the whole Protein Data Bank (PDB). Every X-ray entry is classified as helix-rich, β-rich or mixed. The script then compares their reported resolutions with non-parametric tests and effect sizes, removes sequence redundancy, and adjusts for confounders with regression.
 
@@ -47,9 +47,14 @@ src/07_extended_analyses.py         v1.1: continuous fractions, cut-offs, modell
 src/08_crystal_contacts.py          v1.1: secondary structure of crystal-contact residues (gemmi + freesasa)
 src/09_fill_manuscript_values.py    v1.1: writes the new numbers into the manuscript tokens [[KEY]]
 src/common.py                       shared covariate preparation, model formulas, dedup helper
-tests/smoke_test.sh                 runs steps 2-7 and 9 on SYNTHETIC data (code check only, no network)
+tests/smoke_test.sh                 runs steps 2-7 and 9 on SYNTHETIC data, then the validation scripts (no network)
+tests/crosscheck_independent.py     v1.1.2: recomputes the headline numbers with separate code (imports nothing from src/)
+tests/validate_known_answer.py      v1.1.2: known-answer simulation (planted effects, confounder, false positives)
+tests/known_proteins_check.py       v1.1.2: class assignment of 20 textbook proteins
+tests/build_table_from_archive.py   v1.1.2: builds data/entries_table.csv from the Zenodo zip with little memory
 run_all.sh                          runs every step (Linux/macOS, bash)
 run_all.ps1                         the same for Windows PowerShell
+expected_results/validation/        v1.1.2: outputs of the 28 Nov 2026 validation run
 expected_results/                   results.json, cluster_robust.json, r2_decomposition.json, extended_results.json, crystal_contacts_summary.json from the 27 Nov 2026 run
 figures/                            Fig1_resolution_by_ss_class.png, Fig2_effect_by_subgroup.png (600 dpi, 27 Nov 2026 run)
 ```
@@ -118,6 +123,34 @@ Step 9 first checks that `outputs/results.json` matches `expected_results/result
 | v1.1: CATH mainly β vs mainly α (δ; adjusted) | 0.068; −4.81% | `D_CATH` |
 | v1.1: Wilson B, adjusted / adjusted + log(resolution) | −10.73% / −3.82% | `E_WilsonB` |
 | v1.1: crystal contacts per 100 residues, helix-rich / β-rich | 19.56 / 23.19 | `crystal_contacts_summary.json` |
+
+## Validation (v1.1.2)
+
+Three scripts check that the analysis gives correct numbers, not only that it runs. They were run on 28 Nov 2026 on the archived input data (https://doi.org/10.5281/zenodo.24601243); the outputs are in `expected_results/validation/`. All checks passed.
+
+```bash
+pip install ijson
+python tests/build_table_from_archive.py --zip pdb_snapshot_27nov2026.zip --out data/entries_table.csv
+python tests/crosscheck_independent.py --table data/entries_table.csv --results expected_results/results.json
+python tests/validate_known_answer.py  --table data/entries_table.csv --reps 20 --reps-dir outputs/validation_reps
+python tests/known_proteins_check.py
+```
+
+1. **Rebuilding the table from the archive** gives 205,624 usable entries (62,979 helix-rich, 122,259 mixed, 20,386 β-rich), the same as `expected_results/results.json`.
+2. **Independent re-calculation** (`crosscheck_independent.py`): 18 of 18 numbers agree with `results.json`, including the adjusted effect, −4.58% (95% CI −4.94 to −4.23), recomputed with plain numpy least squares and a hand-written HC3 covariance.
+3. **Known-answer simulation** (`validate_known_answer.py`, 20 replicates per scenario on the real 202,757-row covariate table): the resolution values are replaced with simulated ones carrying a known β-rich effect, and step 3's own regression is run.
+
+| Planted effect | Mean estimate (SD) | 95% CI contains truth | p < 0.05 |
+|---|---|---|---|
+| −10% | −9.93% (0.23) | 18/20 | 20/20 |
+| −5% | −4.98% (0.21) | 20/20 | 20/20 |
+| −2% | −1.99% (0.23) | 18/20 | 20/20 |
+| 0% | +0.03% (0.17) | 20/20 | 0/20 |
+| −5%, with β-rich entries given 0.4× molecular weight and molecular weight affecting resolution | unadjusted −14.78%, adjusted −4.98% | adjusted 19/20 | – |
+
+4. **Known proteins** (`known_proteins_check.py`): of 20 textbook proteins, none was put in the opposite class (no all-α protein called β-rich, no all-β protein called helix-rich). All 6 all-α proteins are helix-rich. Because the classes follow secondary-structure content (≥ 50% of residues) rather than fold, 5 of 8 all-β proteins (40–50% strand) fall in "mixed", and 2 of 6 α/β or α+β proteins (TIM, adenylate kinase; just over 50% helix) fall in "helix-rich".
+
+`validate_known_answer.py` gives each replicate its own random stream, so the run can be split into short pieces (`--reps-dir DIR --time-budget 35`, repeated until it prints the summary). The 28 Nov run was done this way on Linux (Python 3.10.12, numpy 2.2.6, pandas 2.3.3, scipy 1.15.3, statsmodels 0.15.0) and repeated in one piece with Python 3.13 and the package versions in `requirements.txt`; the estimates and confidence limits were identical. Details are in `expected_results/validation/README.md`.
 
 ## Caveats
 

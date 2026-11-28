@@ -2,22 +2,25 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
 title: "beta-rich-diffraction-pdb: resolution of beta-rich vs helix-rich protein crystal structures across the PDB"
-abstract: "Python code that downloads all X-ray entries from the RCSB Protein Data Bank, classifies them as helix-rich, beta-rich or mixed, and compares their reported resolution with non-parametric tests, effect sizes, sequence-cluster deduplication and adjusted regression. It reproduces every number and figure of the accompanying manuscript (PDB snapshot of 27 November 2026). Version 1.1 adds checks with continuous strand fraction, other class cut-offs, modelled-residue fractions, CATH classes, Wilson B, data-collection conditions and crystal contacts."
+abstract: "Python code that downloads all X-ray entries from the RCSB Protein Data Bank, classifies them as helix-rich, beta-rich or mixed, and compares their reported resolution with non-parametric tests, effect sizes, sequence-cluster deduplication and adjusted regression. It reproduces every number and figure of the accompanying manuscript (PDB snapshot of 27 November 2026). Version 1.1 adds checks with continuous strand fraction, other class cut-offs, modelled-residue fractions, CATH classes, Wilson B, data-collection conditions and crystal contacts. Version 1.1.2 adds validation scripts: an independent re-calculation, a known-answer simulation and a known-protein check."
 authors:
   - family-names: Kamaraj
     given-names: Sathish-Kumar
     affiliation: "CICATA Altamira, Instituto Politécnico Nacional"
     orcid: "https://orcid.org/0000-0001-5145-6962"
-version: 1.1.1
-doi: 10.5281/zenodo.24603253
+version: 1.1.2
+doi: 10.5281/zenodo.24600934
 identifiers:
   - type: doi
+    value: 10.5281/zenodo.24600934
+    description: "Software, all versions (Zenodo concept DOI; resolves to the latest release)"
+  - type: doi
     value: 10.5281/zenodo.24603253
-    description: "Software release v1.1.1 (Zenodo)"
+    description: "Software release v1.1.1 (Zenodo), the code that produced the manuscript numbers"
   - type: doi
     value: 10.5281/zenodo.24601243
     description: "Input data: RCSB PDB X-ray snapshot of 27 November 2026 (Zenodo, CC0 1.0)"
-date-released: 2026-11-27
+date-released: 2026-11-28
 license: MIT
 repository-code: "https://github.com/sathishbot-arch/beta-rich-diffraction-pdb"
 keywords:
